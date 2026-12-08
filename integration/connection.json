@@ -1,0 +1,12 @@
+{
+  "projectUrl": "https://script.google.com/home/projects/1XHg6Q07DqpQJJ25rhdg1Do4zWWbiHZvQTvp2uTTc8_zVgbqDxXYHwVuo/edit",
+  "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1XESjYhyJKZZ5g39DEQheAzLZA4RbRT01iV3jFV8ZUY8/edit",
+  "deploymentStatus": "deployed",
+  "endpoint": "https://script.google.com/macros/s/AKfycbx7FmKy-roEh8geMVGKV2F21PzEgIz_tyV9vaynqv7kEJiyIUK36HgtEky2Mefm_LwUgw/exec",
+  "access": "ANYONE_ANONYMOUS",
+  "verification": {
+    "browserSubmission": "passed",
+    "anonymousStatusCheck": "passed",
+    "testRow": "cleared"
+  }
+}
